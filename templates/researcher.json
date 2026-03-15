@@ -1,0 +1,17 @@
+{
+  "_description": "Research session — investigation, analysis, information gathering",
+  "_template": true,
+  "agent": { "name": "", "role": "researcher" },
+  "objective": "",
+  "status": "partial",
+  "decisions": [],
+  "work_done": [],
+  "failed_attempts": [],
+  "open_risks": [],
+  "next_actions": [],
+  "metadata": {
+    "sources_consulted": [],
+    "confidence_level": "medium",
+    "key_findings": []
+  }
+}

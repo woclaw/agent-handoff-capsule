@@ -1,0 +1,17 @@
+{
+  "_description": "Writing session — content creation, editing, documentation",
+  "_template": true,
+  "agent": { "name": "", "role": "writer" },
+  "objective": "",
+  "status": "partial",
+  "decisions": [],
+  "work_done": [],
+  "files_touched": [],
+  "open_risks": [],
+  "next_actions": [],
+  "metadata": {
+    "audience": "",
+    "tone": "",
+    "word_count": 0
+  }
+}

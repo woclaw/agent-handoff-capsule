@@ -1,0 +1,17 @@
+{
+  "_description": "Engineering session — code changes, debugging, feature work",
+  "_template": true,
+  "agent": { "name": "", "role": "engineer" },
+  "objective": "",
+  "status": "partial",
+  "decisions": [],
+  "work_done": [],
+  "files_touched": [],
+  "failed_attempts": [],
+  "open_risks": [],
+  "next_actions": [],
+  "context": {
+    "environment_notes": "",
+    "dependencies": []
+  }
+}

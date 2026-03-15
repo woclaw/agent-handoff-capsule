@@ -1,0 +1,19 @@
+{
+  "_description": "Debugging session — bug investigation, root cause analysis, fixes",
+  "_template": true,
+  "agent": { "name": "", "role": "engineer" },
+  "objective": "",
+  "status": "partial",
+  "decisions": [],
+  "work_done": [],
+  "files_touched": [],
+  "failed_attempts": [],
+  "open_risks": [],
+  "next_actions": [],
+  "metadata": {
+    "bug_id": "",
+    "reproduction_steps": [],
+    "root_cause": "",
+    "fix_verified": false
+  }
+}

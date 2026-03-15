@@ -1,0 +1,31 @@
+{
+  "name": "agent-handoff-capsule",
+  "version": "1.0.0",
+  "description": "Generate structured handoff files for AI agent sessions — capture objectives, decisions, failures, and next actions so the next agent (or human) picks up without context loss.",
+  "main": "src/index.js",
+  "bin": {
+    "ahc": "src/cli.js"
+  },
+  "scripts": {
+    "test": "node test/run.js"
+  },
+  "keywords": [
+    "ai-agents",
+    "handoff",
+    "context",
+    "continuity",
+    "agent-orchestration",
+    "cli",
+    "developer-tools"
+  ],
+  "author": "Northbank <northbank@hibury.org>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "src/",
+    "templates/",
+    "schema/"
+  ]
+}
